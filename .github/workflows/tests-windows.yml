@@ -1,0 +1,23 @@
+name: Windows_test
+on:
+  - pull_request
+jobs:
+  run:
+    runs-on: windows-latest
+    env:
+      OS: windows-latest
+      PYTHON: "3.9"
+    steps:
+      - uses: actions/checkout@master
+        with:
+          fetch-depth: 0
+      - name: Setup Python
+        uses: actions/setup-python@master
+        with:
+          python-version: 3.9
+      - name: "run tests (without neural network)"
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest
+          pip install -e .[extended]
+          pytest tests/
