@@ -224,3 +224,4 @@ If you use `InsurAutoML` in your works, please cite it using the following BibTe
 ## Future
 
 I'm still interested to expand current AutoML package, and have plans to add MLP/RNN structure NAS for NLP tasks (there's a workable algorithm for MLP NAS through nni and still in development of complete structure). Furthermore, explore the topics in explainability, fairness of ML models. But no schedules for such progress can be made.
+"# InsurAutoML-2021" 
